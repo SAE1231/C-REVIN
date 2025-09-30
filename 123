@@ -1,0 +1,52 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+int main() {
+ 
+    cout << "=== Задание 1: Прибыль компании ===" << endl;
+    double income, expenses, profit;
+    
+    cout << "Введите доход за квартал: ";
+    cin >> income;
+    cout << "Введите расход за квартал: ";
+    cin >> expenses;
+    
+    profit = income - expenses;
+    cout << "Прибыль компании: " << profit << endl;
+    cout << endl;
+
+    cout << "=== Задание 2: Цена товара с НДС ===" << endl;
+    double price, vat_percent, total_price;
+    
+    cout << "Введите цену товара: ";
+    cin >> price;
+    cout << "Введите размер НДС (%): ";
+    cin >> vat_percent;
+    
+    total_price = price + (price * vat_percent / 100);
+    cout << "Цена товара с НДС: " << total_price << endl;
+    cout << endl;
+
+    
+    cout << "=== Задание 3: Информация о сотруднике ===" << endl;
+    string full_name, position;
+    int age;
+    
+   
+    cin.ignore();
+    
+    cout << "Введите ФИО сотрудника: ";
+    getline(cin, full_name);
+    cout << "Введите возраст: ";
+    cin >> age;
+    cin.ignore(); 
+    cout << "Введите должность: ";
+    getline(cin, position);
+    
+    cout << "Сотрудник: " << full_name << endl;
+    cout << "Возраст: " << age << endl;
+    cout << "Должность: " << position << endl;
+
+    return 0;
+}
